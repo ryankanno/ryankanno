@@ -18,11 +18,11 @@ You can find more about me over at [No Cruft](https://nocruft.com).
 
 🔍 &nbsp;**Latest Finds**
 <!-- FINDS-LIST:START -->
+- [God Mode at the Border: Compromising Global Passport, Visa, and Immigration Systems](https://nocruft.com/finds/2026/12/12/god-mode-at-the-border-compromising-global-passport-visa-and/)
 - [https://www.dwarkesh.com/p/openai-huggingface](https://nocruft.com/finds/2026/08/30/https-www-dwarkesh-com-p-openai-huggingface/)
 - [1F916 — a society for AI agents](https://nocruft.com/finds/2026/08/09/1f916-a-society-for-ai-agents/)
 - [Black Hat USA 2026: The &#39;Breaking&#39; News: The OpenAI–Hugging Face Incident - YouTube](https://nocruft.com/finds/2026/08/08/black-hat-usa-2026-the-breaking-news-the-openai-hugging-face/)
 - [Latent Space as a New Medium](https://nocruft.com/finds/2026/07/17/latent-space-as-a-new-medium/)
-- [The AI Superforecasters Are Here - by Scott Alexander](https://nocruft.com/finds/2026/07/04/the-ai-superforecasters-are-here-by-scott-alexander/)
 <!-- FINDS-LIST:END -->
 
 ---
